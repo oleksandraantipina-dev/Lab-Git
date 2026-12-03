@@ -54,7 +54,7 @@ void inputParameters(int &n, double &a, double &b, double &h, char &save_choice)
     cout << "Enter step h: ";
     cin >> h; checkValidInput();
 
-    cout << "Do you want to save the results to a file? (y/n): ";
+    cout << "Save results to a file? (y/n): ";
     cin >> save_choice; checkValidInput();
 }
 
